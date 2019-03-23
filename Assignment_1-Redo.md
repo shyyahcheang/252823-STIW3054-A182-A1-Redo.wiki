@@ -48,6 +48,8 @@ https://youtu.be/HuxIWwhk8K0
 
 ![umlDiagram](https://user-images.githubusercontent.com/47626271/54863071-a7538f00-4d7e-11e9-9a91-d91c8fce9fa5.jpg)
 
+**Noted: Please refer the jpeg file from Code part.**
+
 # References
 [Reference 1](https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf)
 
